@@ -25,7 +25,7 @@ recordings are not in the repository ([section 3](#3-recordings)).
 macOS / Linux:
 
 ```sh
-git clone <repository URL> && cd EMG_TQ_Modelling
+git clone https://github.com/reklab/EMG_TQ_Modelling.git && cd EMG_TQ_Modelling
 python3.13 -m venv .venv && source .venv/bin/activate
 pip install -r requirements-lock.txt
 export EMG_DATA_DIR=/path/to/recordings
