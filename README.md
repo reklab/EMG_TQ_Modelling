@@ -260,7 +260,6 @@ table is computed from these rows as described above.
 | `--root DIR` | Score runs under `DIR/` instead of `EXPERIMENTS/runs/` |
 | `--csv FILE` | Also save the per-trial scores to `FILE` (path from the repository root) |
 | `--compare-root DIR` | Compare the predictions with a second copy of the same runs |
-| `--from-s S` | Score from `S` seconds after each trial's start (default 1, as on the dashboard) |
 
 Scores of the study's stored `FE_A0` runs (seeds 13–19), from
 `python -m EXPERIMENTS.analysis.score_spec FE_A0 --root EXPERIMENTS/results_v2`:
